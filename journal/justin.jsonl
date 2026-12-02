@@ -3,3 +3,5 @@
 {"time": "2026-11-19T14:58:43+00:00", "event": "entry", "cid": "GLD-2026-11-19", "symbol": "GLD", "price": 339.266, "usd": 108.41, "close": 341.22, "lower_band": 344.8251042640636, "middle_band": 364.31100000000004}
 {"time": "2026-11-19T14:58:44+00:00", "event": "entry", "cid": "JPM-2026-11-19", "symbol": "JPM", "price": 327.102, "usd": 108.41, "close": 324.13, "lower_band": 326.1020600061091, "middle_band": 338.467}
 {"time": "2026-11-20T14:57:53+00:00", "event": "entry", "cid": "SPY-2026-11-20", "symbol": "SPY", "price": 716.576, "usd": 106.98, "close": 715.84, "lower_band": 720.5018367448489, "middle_band": 751.33625}
+{"time": "2026-12-02T16:24:20+00:00", "event": "close", "cid": "IWM-2026-11-18", "symbol": "IWM", "pnl_pct": 0.0199, "why": "back at the 20-day average"}
+{"time": "2026-12-02T16:24:20+00:00", "event": "close", "cid": "SPY-2026-11-20", "symbol": "SPY", "pnl_pct": 0.03, "why": "back at the 20-day average"}

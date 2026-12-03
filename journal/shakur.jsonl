@@ -15,3 +15,4 @@
 {"time": "2026-11-30T15:26:25+00:00", "event": "entry", "cid": "DIP8-JPM-2026-11-30", "sleeve": "DIP8", "symbol": "JPM", "price": 324.034, "usd": 24.68}
 {"time": "2026-12-02T15:03:08+00:00", "event": "close", "cid": "BOLL-IWM-2026-11-18", "sleeve": "BOLL", "symbol": "IWM", "pnl_pct": 0.0232}
 {"time": "2026-12-02T15:03:08+00:00", "event": "close", "cid": "BOLL-SPY-2026-11-20", "sleeve": "BOLL", "symbol": "SPY", "pnl_pct": 0.0361}
+{"time": "2026-12-03T16:11:16+00:00", "event": "close", "cid": "BOLL-DIA-2026-11-18", "sleeve": "BOLL", "symbol": "DIA", "pnl_pct": 0.0152}

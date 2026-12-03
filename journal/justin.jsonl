@@ -5,3 +5,4 @@
 {"time": "2026-11-20T14:57:53+00:00", "event": "entry", "cid": "SPY-2026-11-20", "symbol": "SPY", "price": 716.576, "usd": 106.98, "close": 715.84, "lower_band": 720.5018367448489, "middle_band": 751.33625}
 {"time": "2026-12-02T16:24:20+00:00", "event": "close", "cid": "IWM-2026-11-18", "symbol": "IWM", "pnl_pct": 0.0199, "why": "back at the 20-day average"}
 {"time": "2026-12-02T16:24:20+00:00", "event": "close", "cid": "SPY-2026-11-20", "symbol": "SPY", "pnl_pct": 0.03, "why": "back at the 20-day average"}
+{"time": "2026-12-03T16:32:46+00:00", "event": "close", "cid": "DIA-2026-11-18", "symbol": "DIA", "pnl_pct": 0.0125, "why": "back at the 20-day average"}

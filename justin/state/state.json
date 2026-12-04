@@ -2,12 +2,12 @@
  "positions": {
   "GLD": {
    "entry": 339.266,
-   "days": 9,
+   "days": 10,
    "opened": "2026-11-19"
   },
   "JPM": {
    "entry": 327.102,
-   "days": 9,
+   "days": 10,
    "opened": "2026-11-19"
   }
  },
@@ -40,5 +40,5 @@
    "why": "back at the 20-day average"
   }
  ],
- "last_day": "2026-12-03"
+ "last_day": "2026-12-04"
 }

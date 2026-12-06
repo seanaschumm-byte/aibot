@@ -19,16 +19,17 @@
     "why": "weekly buy: new deposit + money from earlier sales"
    }
   ],
-  "signal_day": "2026-12-05",
+  "signal_day": "2026-12-06",
   "deposit_weeks": [
    "2026W48",
    "2026W49"
   ]
  },
  "ETH": {
-  "lots": [
+  "lots": [],
+  "closed": [
    {
-    "qty": 0.12554950758,
+    "qty": 5.799999924782639e-10,
     "entry": 1692.837,
     "peak": 1692.837,
     "half": false,
@@ -36,7 +37,7 @@
     "why": "MACD buy signal"
    },
    {
-    "qty": 0.024910768995000002,
+    "qty": 9.950000025293892e-10,
     "entry": 1656.595,
     "peak": 1656.595,
     "half": false,
@@ -44,17 +45,17 @@
     "why": "weekly buy: new deposit + money from earlier sales"
    }
   ],
-  "closed": [],
-  "signal_day": "2026-12-05",
+  "signal_day": "2026-12-06",
   "deposit_weeks": [
    "2026W48",
    "2026W49"
   ]
  },
  "SOL": {
-  "lots": [
+  "lots": [],
+  "closed": [
    {
-    "qty": 2.9284153102575003,
+    "qty": 2.5750024335025046e-10,
     "entry": 72.304,
     "peak": 72.304,
     "half": false,
@@ -62,7 +63,7 @@
     "why": "MACD buy signal"
    },
    {
-    "qty": 0.5889609703425001,
+    "qty": 3.4250002833857707e-10,
     "entry": 71.339,
     "peak": 71.339,
     "half": false,
@@ -70,8 +71,7 @@
     "why": "weekly buy: new deposit + money from earlier sales"
    }
   ],
-  "closed": [],
-  "signal_day": "2026-12-05",
+  "signal_day": "2026-12-06",
   "deposit_weeks": [
    "2026W48",
    "2026W49"

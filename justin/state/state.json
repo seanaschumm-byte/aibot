@@ -1,14 +1,14 @@
 {
  "positions": {
-  "GLD": {
-   "entry": 339.266,
-   "days": 10,
-   "opened": "2026-11-19"
-  },
   "JPM": {
    "entry": 327.102,
-   "days": 10,
+   "days": 11,
    "opened": "2026-11-19"
+  },
+  "MSFT": {
+   "entry": 457.188,
+   "days": 0,
+   "opened": "2026-12-07"
   }
  },
  "closed": [
@@ -38,7 +38,16 @@
    "opened": "2026-11-18",
    "closed": "2026-12-03",
    "why": "back at the 20-day average"
+  },
+  {
+   "symbol": "GLD",
+   "entry": 339.266,
+   "exit": 346.628,
+   "result": 0.0217,
+   "opened": "2026-11-19",
+   "closed": "2026-12-07",
+   "why": "back at the 20-day average"
   }
  ],
- "last_day": "2026-12-04"
+ "last_day": "2026-12-07"
 }

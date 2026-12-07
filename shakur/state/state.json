@@ -13,12 +13,12 @@
    },
    "IWM": {
     "entry": 276.94,
-    "days": 1,
+    "days": 2,
     "opened": "2026-12-03"
    },
    "DIA": {
     "entry": 512.63,
-    "days": 7,
+    "days": 8,
     "opened": "2026-12-03"
    }
   },
@@ -61,7 +61,7 @@
   "positions": {
    "SPY": {
     "entry": 718.91,
-    "days": 29,
+    "days": 30,
     "opened": "2026-11-25"
    }
   },
@@ -75,7 +75,7 @@
     "closed": "2026-11-24"
    }
   ],
-  "last_day": "2026-11-24",
+  "last_day": "2026-12-07",
   "topped_up": []
  },
  "CONN_CRYPTO": {
@@ -88,28 +88,28 @@
   "positions": {
    "XLE": {
     "entry": 64.138,
-    "days": 10,
+    "days": 11,
     "opened": "2026-11-17"
-   },
-   "MSFT": {
-    "entry": 507.358,
-    "days": 9,
-    "opened": "2026-11-18"
    },
    "AMZN": {
     "entry": 257.81,
-    "days": 6,
+    "days": 7,
     "opened": "2026-11-23"
    },
    "META": {
     "entry": 597.82,
-    "days": 12,
+    "days": 13,
     "opened": "2026-11-24"
    },
    "JPM": {
     "entry": 324.034,
-    "days": 2,
+    "days": 3,
     "opened": "2026-11-30"
+   },
+   "MSFT": {
+    "entry": 456.476,
+    "days": 0,
+    "opened": "2026-12-07"
    }
   },
   "closed": [
@@ -120,19 +120,21 @@
     "result": -0.0524,
     "opened": "2026-11-16",
     "closed": "2026-11-23"
+   },
+   {
+    "symbol": "MSFT",
+    "entry": 507.358,
+    "exit": 456.434,
+    "result": -0.1004,
+    "opened": "2026-11-18",
+    "closed": "2026-12-07"
    }
   ],
-  "last_day": "2026-12-04",
+  "last_day": "2026-12-07",
   "topped_up": []
  },
  "FABER": {
-  "positions": {
-   "SPY": {
-    "entry": 690.68,
-    "days": 31,
-    "opened": "2026-11-23"
-   }
-  },
+  "positions": {},
   "closed": [
    {
     "symbol": "SPY",
@@ -141,9 +143,17 @@
     "result": -0.0407,
     "opened": "2026-11-16",
     "closed": "2026-11-20"
+   },
+   {
+    "symbol": "SPY",
+    "entry": 690.68,
+    "exit": 724.186,
+    "result": 0.0485,
+    "opened": "2026-11-23",
+    "closed": "2026-12-07"
    }
   ],
-  "last_day": "2026-12-04",
+  "last_day": "2026-12-07",
   "topped_up": [
    "2026W49"
   ]

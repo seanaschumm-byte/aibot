@@ -19,3 +19,4 @@
 {"time": "2026-12-07T15:27:38+00:00", "event": "close", "cid": "DIP8-MSFT-2026-11-18", "sleeve": "DIP8", "symbol": "MSFT", "pnl_pct": -0.1004}
 {"time": "2026-12-07T15:27:38+00:00", "event": "entry", "cid": "DIP8-MSFT-2026-12-07", "sleeve": "DIP8", "symbol": "MSFT", "price": 456.476, "usd": 27.92}
 {"time": "2026-12-07T15:27:38+00:00", "event": "close", "cid": "FABER-SPY-2026-11-23", "sleeve": "FABER", "symbol": "SPY", "pnl_pct": 0.0485}
+{"time": "2026-12-08T15:22:56+00:00", "event": "close", "cid": "BOLL-GLD-2026-11-19", "sleeve": "BOLL", "symbol": "GLD", "pnl_pct": 0.0206}

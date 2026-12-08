@@ -106,7 +106,7 @@
    },
    "META": {
     "entry": 597.82,
-    "days": 14,
+    "days": 15,
     "opened": "2026-11-24"
    },
    "JPM": {
@@ -145,7 +145,7 @@
   "positions": {
    "SPY": {
     "entry": 721.09,
-    "days": 1,
+    "days": 2,
     "opened": "2026-12-08"
    }
   },

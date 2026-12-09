@@ -1,17 +1,17 @@
-# Bot status: 09-12-2026 19:06 (Dutch time)
+# Bot status: 09-12-2026 20:58 (Dutch time)
 
-Alpaca paper account: equity **$99,860.92**, cash $97,023.98. All bots share this account; below it is split per bot.
+Alpaca paper account: equity **$99,885.27**, cash $97,052.65. All bots share this account; below it is split per bot.
 
 | Bot | Bought | Sold | Holding now | Profit / loss | Buys | Open orders | Last fill |
 |---|---|---|---|---|---|---|---|
-| $ Bot 5 - Smart Reserve | $536.29 | $192.70 | $333.25 | 🔴 $-10.34 (-1.9%) | 20 | 0 | 07-12 13:41 |
-| Sean Lavarge | $564.96 | $0.00 | $664.54 | 🟢 $+99.58 (+17.6%) | 5 | 0 | 04-12 18:29 |
-| Sean Realistisch | $597.87 | $97.88 | $491.41 | 🔴 $-8.58 (-1.4%) | 4 | 0 | 19-11 21:45 |
-| MACD Nasdaq | $863.08 | $0.00 | $851.73 | 🔴 $-11.35 (-1.3%) | 8 | 0 | 07-12 15:55 |
+| $ Bot 5 - Smart Reserve | $536.29 | $221.38 | $299.59 | 🔴 $-15.33 (-2.9%) | 20 | 0 | 09-12 20:54 |
+| Sean Lavarge | $564.96 | $0.00 | $697.88 | 🟢 $+132.92 (+23.5%) | 5 | 0 | 04-12 18:29 |
+| Sean Realistisch | $597.87 | $97.88 | $490.45 | 🔴 $-9.54 (-1.6%) | 4 | 0 | 19-11 21:45 |
+| MACD Nasdaq | $863.08 | $0.00 | $851.26 | 🔴 $-11.82 (-1.4%) | 8 | 0 | 07-12 15:55 |
 | Botsi | $763.25 | $589.65 | $0.00 | 🔴 $-173.59 (-22.7%) | 6 | 0 | 06-12 01:26 |
-| Justin | $714.60 | $442.01 | $277.12 | 🟢 $+4.53 (+0.6%) | 6 | 0 | 07-12 16:10 |
-| AI trading bot Shakur | $522.01 | $404.96 | $108.23 | 🔴 $-8.83 (-1.7%) | 14 | 0 | 08-12 16:22 |
-| Manual trades | $140.85 | $0.00 | $110.66 | 🔴 $-30.19 (-21.4%) | 5 | 5 | 14-11 10:05 |
+| Justin | $714.60 | $442.01 | $276.11 | 🟢 $+3.53 (+0.5%) | 6 | 0 | 07-12 16:10 |
+| AI trading bot Shakur | $522.01 | $404.96 | $107.80 | 🔴 $-9.25 (-1.8%) | 14 | 0 | 08-12 16:22 |
+| Manual trades | $140.85 | $0.00 | $109.61 | 🔴 $-31.24 (-22.2%) | 5 | 5 | 14-11 10:05 |
 
 Profit / loss = sold + current value of holdings − bought (after Alpaca's 0.25% crypto fee). Money a bot hasn't spent yet isn't counted.
 
@@ -20,27 +20,26 @@ _EUR 500 + EUR 100/week pot, EUR 25 per dip_ · order label `rsv-`
 
 | Holding | Quantity | Price now | Value |
 |---|---|---|---|
-| BTC/USD | 0.00197662 | $50,924.58 | $100.66 |
-| ADA/USD | 583.083 | $0.130900 | $76.33 |
-| SOL/USD | 0.468664 | $61.81 | $28.97 |
-| ETH/USD | 0.0500614 | $1,507.01 | $75.44 |
-| LINK/USD | 3.54422 | $7.50 | $26.56 |
-| XRP/USD | 31.5136 | $0.802600 | $25.29 |
+| BTC/USD | 0.00197662 | $49,842.07 | $98.52 |
+| ADA/USD | 583.083 | $0.129330 | $75.41 |
+| ETH/USD | 0.0500614 | $1,492.57 | $74.72 |
+| LINK/USD | 3.54422 | $7.29 | $25.83 |
+| XRP/USD | 31.5136 | $0.797000 | $25.12 |
 
 Last fills:
 
+- 09-12 20:54: SELL 0.468664 SOL/USD @ $61.34
 - 07-12 13:41: SELL 5.0696 AVAX/USD @ $5.65
 - 05-12 15:45: BUY 0.00061661 BTC/USD @ $42,946.96
 - 05-12 14:52: BUY 5.08231 AVAX/USD @ $5.20
 - 05-12 05:26: BUY 0.0188757 ETH/USD @ $1,402.67
-- 05-12 04:18: BUY 0.469838 SOL/USD @ $56.29
 
 ## Sean Lavarge
 _2x crypto ETFs (BITU/ETHT/SOLZ, SBIT/ETHD), EUR 500 + EUR 150/week_ · order label `sl-`
 
 | Holding | Quantity | Price now | Value |
 |---|---|---|---|
-| SBIT | 9.28774 | $71.55 | $664.54 |
+| SBIT | 9.28774 | $75.14 | $697.88 |
 
 Last fills:
 
@@ -55,7 +54,7 @@ _trend following: SPY/QQQ (2x SSO/QLD), GLD, bonds TLT + IEF; $500 + $300/month_
 
 | Holding | Quantity | Price now | Value |
 |---|---|---|---|
-| SPY | 0.680015 | $722.65 | $491.41 |
+| SPY | 0.680015 | $721.24 | $490.45 |
 
 Last fills:
 
@@ -70,7 +69,7 @@ _QQQ core 60% (buy weekly, never sell) + satellite 40% (MACD + 12% dips, 50% at 
 
 | Holding | Quantity | Price now | Value |
 |---|---|---|---|
-| QQQ | 1.30923 | $650.56 | $851.73 |
+| QQQ | 1.30923 | $650.20 | $851.26 |
 
 Last fills:
 
@@ -98,8 +97,8 @@ _Bollinger Band bounce on 15 US stocks/ETFs, max 5 positions; EUR 500 + EUR 100/
 
 | Holding | Quantity | Price now | Value |
 |---|---|---|---|
-| JPM | 0.331395 | $312.36 | $103.51 |
-| MSFT | 0.378991 | $458.08 | $173.61 |
+| JPM | 0.331395 | $311.52 | $103.23 |
+| MSFT | 0.378991 | $456.15 | $172.88 |
 
 Last fills:
 
@@ -114,11 +113,11 @@ _6 strategies from the 6-month top 10 (Bollinger, Turtle BTC, Connors SPY + cryp
 
 | Holding | Quantity | Price now | Value |
 |---|---|---|---|
-| SPY | 2.128e-06 | $722.65 | $0.00 |
-| XLE | 0.282516 | $62.83 | $17.75 |
-| MSFT | 0.0611432 | $458.08 | $28.01 |
-| JPM | 0.131979 | $312.36 | $41.23 |
-| AMZN | 0.0822699 | $258.19 | $21.24 |
+| SPY | 2.128e-06 | $721.24 | $0.00 |
+| XLE | 0.282516 | $62.49 | $17.65 |
+| MSFT | 0.0611432 | $456.15 | $27.89 |
+| JPM | 0.131979 | $311.52 | $41.11 |
+| AMZN | 0.0822699 | $256.97 | $21.14 |
 
 Last fills:
 
@@ -133,11 +132,11 @@ _5 x EUR 25 crypto: sell at +30%, stop-loss at -40%_ · order label `manual25-`
 
 | Holding | Quantity | Price now | Value |
 |---|---|---|---|
-| ETH/USD | 0.0148009 | $1,507.01 | $22.31 |
-| SOL/USD | 0.372449 | $61.81 | $23.02 |
-| DOGE/USD | 447.633 | $0.049176 | $22.01 |
-| XRP/USD | 28.4314 | $0.802600 | $22.82 |
-| AVAX/USD | 3.48572 | $5.88 | $20.51 |
+| ETH/USD | 0.0148009 | $1,492.57 | $22.09 |
+| SOL/USD | 0.372449 | $61.12 | $22.76 |
+| DOGE/USD | 447.633 | $0.049344 | $22.09 |
+| XRP/USD | 28.4314 | $0.797000 | $22.66 |
+| AVAX/USD | 3.48572 | $5.74 | $20.01 |
 
 Last fills:
 

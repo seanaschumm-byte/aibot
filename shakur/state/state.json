@@ -13,7 +13,7 @@
    },
    "DIA": {
     "entry": 512.63,
-    "days": 16,
+    "days": 17,
     "opened": "2026-12-03"
    },
    "SPY": {
@@ -74,7 +74,7 @@
   "positions": {
    "SPY": {
     "entry": 718.91,
-    "days": 32,
+    "days": 33,
     "opened": "2026-11-25"
    }
   },
@@ -88,7 +88,7 @@
     "closed": "2026-11-24"
    }
   ],
-  "last_day": "2026-12-09",
+  "last_day": "2026-12-10",
   "topped_up": []
  },
  "CONN_CRYPTO": {
@@ -111,7 +111,7 @@
    },
    "META": {
     "entry": 597.82,
-    "days": 22,
+    "days": 23,
     "opened": "2026-11-24"
    },
    "JPM": {
@@ -150,7 +150,7 @@
   "positions": {
    "SPY": {
     "entry": 721.09,
-    "days": 9,
+    "days": 10,
     "opened": "2026-12-08"
    }
   },

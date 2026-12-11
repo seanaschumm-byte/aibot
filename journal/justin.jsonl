@@ -8,3 +8,4 @@
 {"time": "2026-12-03T16:32:46+00:00", "event": "close", "cid": "DIA-2026-11-18", "symbol": "DIA", "pnl_pct": 0.0125, "why": "back at the 20-day average"}
 {"time": "2026-12-07T15:10:27+00:00", "event": "close", "cid": "GLD-2026-11-19", "symbol": "GLD", "pnl_pct": 0.0217, "why": "back at the 20-day average"}
 {"time": "2026-12-07T15:10:27+00:00", "event": "entry", "cid": "MSFT-2026-12-07", "symbol": "MSFT", "price": 457.188, "usd": 173.28, "close": 450.2, "lower_band": 452.4919142925332, "middle_band": 500.57375}
+{"time": "2026-12-11T15:40:52+00:00", "event": "entry", "cid": "AAPL-2026-12-11", "symbol": "AAPL", "price": 339.754, "usd": 170.45, "close": 341.34, "lower_band": 342.48745815166177, "middle_band": 351.15524999999997}

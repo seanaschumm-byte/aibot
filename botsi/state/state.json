@@ -1,6 +1,15 @@
 {
  "BTC": {
-  "lots": [],
+  "lots": [
+   {
+    "qty": 0.0045228515325,
+    "entry": 47721.64,
+    "peak": 47721.64,
+    "half": false,
+    "opened": "2026-12-13",
+    "why": "MACD buy signal"
+   }
+  ],
   "closed": [
    {
     "qty": 2.3500000036202895e-10,
@@ -19,10 +28,11 @@
     "why": "weekly buy: new deposit + money from earlier sales"
    }
   ],
-  "signal_day": "2026-12-12",
+  "signal_day": "2026-12-13",
   "deposit_weeks": [
    "2026W48",
-   "2026W49"
+   "2026W49",
+   "2026W50"
   ]
  },
  "ETH": {
@@ -54,7 +64,7 @@
     "why": "weekly buy: new deposit + money from earlier sales"
    }
   ],
-  "signal_day": "2026-12-12",
+  "signal_day": "2026-12-13",
   "deposit_weeks": [
    "2026W48",
    "2026W49",
@@ -81,7 +91,7 @@
     "why": "weekly buy: new deposit + money from earlier sales"
    }
   ],
-  "signal_day": "2026-12-12",
+  "signal_day": "2026-12-13",
   "deposit_weeks": [
    "2026W48",
    "2026W49"

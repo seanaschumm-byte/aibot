@@ -32,6 +32,14 @@
     "half": false,
     "opened": "2026-12-07",
     "why": "core weekly buy"
+   },
+   {
+    "qty": 0.096210336,
+    "entry": 646.812,
+    "peak": 646.812,
+    "half": false,
+    "opened": "2026-12-14",
+    "why": "core weekly buy"
    }
   ],
   "closed": [],
@@ -40,7 +48,8 @@
    "2026W47",
    "2026W48",
    "2026W49",
-   "2026W50"
+   "2026W50",
+   "2026W51"
   ],
   "sold": null
  },
@@ -77,17 +86,26 @@
     "half": false,
     "opened": "2026-12-07",
     "why": "12% dip under the 3-month high"
+   },
+   {
+    "qty": 0.064128925,
+    "entry": 646.822,
+    "peak": 646.822,
+    "half": false,
+    "opened": "2026-12-14",
+    "why": "weekly buy: new deposit + money from earlier sales (in a dip)"
    }
   ],
   "closed": [],
-  "signal_day": "2026-12-11",
+  "signal_day": "2026-12-14",
   "deposit_weeks": [
    "2026W47",
    "2026W48",
    "2026W49",
    "2026W49",
    "2026W49",
-   "2026W50"
+   "2026W50",
+   "2026W51"
   ]
  }
 }

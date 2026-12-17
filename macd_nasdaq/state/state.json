@@ -82,7 +82,7 @@
    {
     "qty": 0.060147584,
     "entry": 646.41,
-    "peak": 652.21,
+    "peak": 665.18,
     "half": false,
     "opened": "2026-12-07",
     "why": "12% dip under the 3-month high"
@@ -90,14 +90,14 @@
    {
     "qty": 0.064128925,
     "entry": 646.822,
-    "peak": 646.822,
+    "peak": 665.18,
     "half": false,
     "opened": "2026-12-14",
     "why": "weekly buy: new deposit + money from earlier sales (in a dip)"
    }
   ],
   "closed": [],
-  "signal_day": "2026-12-14",
+  "signal_day": "2026-12-17",
   "deposit_weeks": [
    "2026W47",
    "2026W48",

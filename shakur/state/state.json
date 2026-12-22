@@ -3,27 +3,27 @@
   "positions": {
    "JPM": {
     "entry": 324.288,
-    "days": 11,
+    "days": 12,
     "opened": "2026-11-19"
    },
    "IWM": {
     "entry": 276.94,
-    "days": 13,
+    "days": 14,
     "opened": "2026-12-03"
    },
    "DIA": {
     "entry": 512.63,
-    "days": 23,
+    "days": 24,
     "opened": "2026-12-03"
    },
    "SPY": {
     "entry": 721.09,
-    "days": 3,
+    "days": 4,
     "opened": "2026-12-08"
    },
    "GLD": {
     "entry": 344.62,
-    "days": 6,
+    "days": 7,
     "opened": "2026-12-09"
    }
   },
@@ -74,7 +74,7 @@
   "positions": {
    "SPY": {
     "entry": 718.91,
-    "days": 36,
+    "days": 37,
     "opened": "2026-11-25"
    }
   },
@@ -111,7 +111,7 @@
    },
    "META": {
     "entry": 597.82,
-    "days": 33,
+    "days": 34,
     "opened": "2026-11-24"
    },
    "JPM": {
@@ -150,7 +150,7 @@
   "positions": {
    "SPY": {
     "entry": 721.09,
-    "days": 20,
+    "days": 21,
     "opened": "2026-12-08"
    }
   },

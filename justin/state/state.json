@@ -2,17 +2,17 @@
  "positions": {
   "JPM": {
    "entry": 327.102,
-   "days": 19,
+   "days": 20,
    "opened": "2026-11-19"
   },
   "MSFT": {
    "entry": 457.188,
-   "days": 8,
+   "days": 9,
    "opened": "2026-12-07"
   },
   "AAPL": {
    "entry": 339.754,
-   "days": 4,
+   "days": 5,
    "opened": "2026-12-11"
   }
  },
@@ -63,5 +63,5 @@
    "why": "back at the 20-day average"
   }
  ],
- "last_day": "2026-12-22"
+ "last_day": "2026-12-23"
 }

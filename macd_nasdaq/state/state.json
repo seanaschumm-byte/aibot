@@ -107,14 +107,14 @@
    {
     "qty": 0.060677027,
     "entry": 666.974,
-    "peak": 666.974,
+    "peak": 674.78,
     "half": false,
     "opened": "2026-12-22",
     "why": "weekly buy: new deposit + money from earlier sales"
    }
   ],
   "closed": [],
-  "signal_day": "2026-12-22",
+  "signal_day": "2026-12-23",
   "deposit_weeks": [
    "2026W47",
    "2026W48",

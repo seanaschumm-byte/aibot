@@ -24,6 +24,14 @@
     "half": false,
     "opened": "2026-12-21",
     "why": "weekly buy: new deposit + money from earlier sales"
+   },
+   {
+    "qty": 0.0007147596225,
+    "entry": 49221.399,
+    "peak": 49221.399,
+    "half": false,
+    "opened": "2026-12-28",
+    "why": "weekly buy: new deposit + money from earlier sales"
    }
   ],
   "closed": [
@@ -44,13 +52,14 @@
     "why": "weekly buy: new deposit + money from earlier sales"
    }
   ],
-  "signal_day": "2026-12-27",
+  "signal_day": "2026-12-28",
   "deposit_weeks": [
    "2026W48",
    "2026W49",
    "2026W50",
    "2026W51",
-   "2026W52"
+   "2026W52",
+   "2026W53"
   ]
  },
  "ETH": {
@@ -78,6 +87,14 @@
     "half": false,
     "opened": "2026-12-21",
     "why": "weekly buy: new deposit + money from earlier sales"
+   },
+   {
+    "qty": 0.022306859085000002,
+    "entry": 1577.41,
+    "peak": 1577.41,
+    "half": false,
+    "opened": "2026-12-28",
+    "why": "weekly buy: new deposit + money from earlier sales"
    }
   ],
   "closed": [
@@ -98,13 +115,14 @@
     "why": "weekly buy: new deposit + money from earlier sales"
    }
   ],
-  "signal_day": "2026-12-27",
+  "signal_day": "2026-12-28",
   "deposit_weeks": [
    "2026W48",
    "2026W49",
    "2026W50",
    "2026W51",
-   "2026W52"
+   "2026W52",
+   "2026W53"
   ]
  },
  "SOL": {
@@ -123,6 +141,14 @@
     "peak": 58.77,
     "half": false,
     "opened": "2026-12-21",
+    "why": "weekly buy: new deposit + money from earlier sales"
+   },
+   {
+    "qty": 0.5908057707825,
+    "entry": 59.89,
+    "peak": 59.89,
+    "half": false,
+    "opened": "2026-12-28",
     "why": "weekly buy: new deposit + money from earlier sales"
    }
   ],
@@ -144,12 +170,13 @@
     "why": "weekly buy: new deposit + money from earlier sales"
    }
   ],
-  "signal_day": "2026-12-27",
+  "signal_day": "2026-12-28",
   "deposit_weeks": [
    "2026W48",
    "2026W49",
    "2026W51",
-   "2026W52"
+   "2026W52",
+   "2026W53"
   ]
  }
 }

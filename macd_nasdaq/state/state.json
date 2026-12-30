@@ -48,6 +48,14 @@
     "half": false,
     "opened": "2026-12-22",
     "why": "core weekly buy"
+   },
+   {
+    "qty": 0.086736996,
+    "entry": 669.034,
+    "peak": 669.034,
+    "half": false,
+    "opened": "2026-12-30",
+    "why": "core weekly buy"
    }
   ],
   "closed": [],
@@ -58,7 +66,8 @@
    "2026W49",
    "2026W50",
    "2026W51",
-   "2026W52"
+   "2026W52",
+   "2026W53"
   ],
   "sold": null
  },
@@ -111,10 +120,18 @@
     "half": false,
     "opened": "2026-12-22",
     "why": "weekly buy: new deposit + money from earlier sales"
+   },
+   {
+    "qty": 0.057830338,
+    "entry": 669.026,
+    "peak": 669.026,
+    "half": false,
+    "opened": "2026-12-30",
+    "why": "weekly buy: new deposit + money from earlier sales"
    }
   ],
   "closed": [],
-  "signal_day": "2026-12-23",
+  "signal_day": "2026-12-30",
   "deposit_weeks": [
    "2026W47",
    "2026W48",
@@ -124,7 +141,8 @@
    "2026W50",
    "2026W51",
    "2026W51",
-   "2026W52"
+   "2026W52",
+   "2026W53"
   ]
  }
 }
